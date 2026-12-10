@@ -1,17 +1,19 @@
 <!-- ================================================================== -->
-<!--       MΛNZΛ_DEV — GitHub Profile README  ·  Claude AI Theme       -->
+<!--       MΛNZΛ_DEV — GitHub Profile README                           -->
 <!-- ================================================================== -->
 
 <div align="center">
 
-<!-- ═══ MAIN HEADER BANNER — venom, warm Claude gradient ═══ -->
+<!-- ═══ MAIN HEADER BANNER ═══ -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=300&color=0:1C1510,40:2D1E14,80:4A2E1C,100:CC785C&text=M%CE%9BNZ%CE%9B_DEV&fontSize=76&fontColor=F0EDE8&animation=fadeIn&stroke=CC785C&strokeWidth=2&desc=%E2%97%88%20I%20AM%20A%20DEVELOPER%20%E2%97%88&descSize=23&descAlignY=80&descColor=E8C4A8"/>
 
-<!-- ═══ SUBTITLE BANNER ═══ -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=50&color=0:2D1E14,100:CC785C&text=%E2%AD%90%20MY%20FAVORITE%20LANGUAGE%20:%20PYTHON%20%F0%9F%90%8D%20%E2%AD%90&fontSize=18&fontColor=F0EDE8&animation=fadeIn"/>
-
 <!-- ═══ MAIN TYPING ANIMATION ═══ -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=22&duration=2500&pause=1000&color=CC785C&center=true&vCenter=true&width=800&height=65&lines=%F0%9F%92%BB+I+AM+DEVELOPER+MANZA_DEV+%F0%9F%92%BB;%F0%9F%90%8D+MY+FAVORITE+LANGUAGE+:+PYTHON+%F0%9F%90%8D;%E2%9A%A1+HIGH+SPEED+API+BUILDER+%E2%9A%A1;%F0%9F%A4%96+AI+POWERED+DEVELOPER+%F0%9F%A4%96;%F0%9F%8C%90+BUILDING+THE+FUTURE+WITH+CODE+%F0%9F%8C%90;%F0%9F%9A%80+OPEN+SOURCE+%7C+NEVER+STOP+LEARNING+%F0%9F%9A%80" alt="Typing Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=22&duration=2500&pause=1000&color=CC785C&center=true&vCenter=true&width=800&height=65&lines=%F0%9F%92%BB+I+AM+DEVELOPER+MANZA_DEV+%F0%9F%92%BB;%F0%9F%90%8D+MY+FAVORITE+LANGUAGE+:+PYTHON+%F0%9F%90%8D;%E2%9A%A1+HIGH+SPEED+API+BUILDER+%E2%9A%A1;%F0%9F%A4%96+AI+ASSISTED+DEVELOPER+%F0%9F%A4%96;%F0%9F%8C%90+BUILDING+THE+FUTURE+WITH+CODE+%F0%9F%8C%90;%F0%9F%9A%80+OPEN+SOURCE+%7C+NEVER+STOP+LEARNING+%F0%9F%9A%80" alt="Typing Animation"/>
+
+<br/>
+
+<!-- ═══ MOVING ANIMATION (coding / AI vibe) ═══ -->
+<img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="420"/>
 
 <br/>
 
@@ -30,56 +32,32 @@
 
 ---
 
-## 🧬 `MΛNZΛ_DEV@terminal:~$`
+## 👋 About Me
 
 <table>
 <tr>
-<td width="55%">
+<td width="55%" valign="top">
 
-```python
-class ManzaDev:
-    '''
-    ╔════════════════════════════════════════╗
-    ║  ◈ INITIALIZING MΛNZΛ_DEV...         
-    ║  ◈ LOADING... [██████████] 100%      
-    ║  ◈ AI ASSISTANT : Claude AI  ✔       
-    ║  ◈ STATUS       : ONLINE     ✔       
-    ╚════════════════════════════════════════╝
-    '''
-    def __init__(self):
-        self.name      = "MΛNZΛ_DEV"
-        self.username  = "manzaDevloper2"
-        self.location  = "Indonesia 🇮🇩"
-        self.bio       = "hello i love code 💻"
-        self.pronouns  = "he / him"
-        self.website   = "manzabioku.vercel.app"
-        self.ai_tools  = ["Claude AI 🤖", "Copilot ⚡"]
+- 🧑‍💻 **Name:** MΛNZΛ_DEV
+- 🌏 **Location:** Indonesia 🇮🇩
+- 💬 **Bio:** hello i love code 💻
+- 🏳️ **Pronouns:** he / him
+- 🌐 **Website:** [manzabioku.vercel.app](https://manzabioku.vercel.app)
+- 🤖 **AI Tools:** Claude AI, GitHub Copilot
 
-    @property
-    def skill_set(self):
-        return {
-            "⭐ Fav Language" : "Python 🐍",
-            "⚡ API"          : "FastAPI / Flask",
-            "☁️  Deploy"      : "Vercel",
-            "🤖 AI"           : "Claude AI"
-        }
+**⭐ Skills**
+| Category | Stack |
+|---|---|
+| Favorite Language | Python 🐍 |
+| API | FastAPI / Flask |
+| Deploy | Vercel |
+| AI Assistant | Claude AI |
 
-    def daily_routine(self):
-        return [
-            "☕ Coffee",
-            "💻 Write Code",
-            "🤖 Ask Claude AI",
-            "🐛 Debug",
-            "🔁 Repeat"
-        ]
-
-me = ManzaDev()
-print(f"◈ I am {me.name} — {me.bio}")
-print(f"◈ Powered by: {me.ai_tools[0]}")
-```
+**☕ Daily Routine**
+Coffee → Write Code → Ask Claude AI → Debug → Repeat 🔁
 
 </td>
-<td width="45%" align="center">
+<td width="45%" align="center" valign="top">
 
 <img src="https://github-readme-stats.vercel.app/api?username=manzaDevloper2&show_icons=true&hide_border=true&bg_color=1C1510&title_color=CC785C&icon_color=E8C4A8&text_color=F0EDE8&count_private=true&include_all_commits=true" width="100%"/>
 
@@ -93,11 +71,11 @@ print(f"◈ Powered by: {me.ai_tools[0]}")
 
 ---
 
-## ⚡ TECH STACK
+## ⚡ Tech Stack
 
 <div align="center">
 
-**`[ LANGUAGES ]`**
+**Languages**
 
 ![Python](https://img.shields.io/badge/Python-1C1510?style=for-the-badge&logo=python&logoColor=CC785C)
 ![JavaScript](https://img.shields.io/badge/JavaScript-1C1510?style=for-the-badge&logo=javascript&logoColor=CC785C)
@@ -106,7 +84,7 @@ print(f"◈ Powered by: {me.ai_tools[0]}")
 ![Bash](https://img.shields.io/badge/Bash-1C1510?style=for-the-badge&logo=gnubash&logoColor=CC785C)
 ![Markdown](https://img.shields.io/badge/Markdown-1C1510?style=for-the-badge&logo=markdown&logoColor=CC785C)
 
-**`[ FRAMEWORKS & API ]`**
+**Frameworks & API**
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-1C1510?style=for-the-badge&logo=fastapi&logoColor=CC785C)
 ![Flask](https://img.shields.io/badge/Flask-1C1510?style=for-the-badge&logo=flask&logoColor=CC785C)
@@ -114,7 +92,7 @@ print(f"◈ Powered by: {me.ai_tools[0]}")
 ![OpenAPI](https://img.shields.io/badge/OpenAPI-1C1510?style=for-the-badge&logo=openapiinitiative&logoColor=CC785C)
 ![Swagger](https://img.shields.io/badge/Swagger-1C1510?style=for-the-badge&logo=swagger&logoColor=CC785C)
 
-**`[ TOOLS & PLATFORMS ]`**
+**Tools & Platforms**
 
 ![Git](https://img.shields.io/badge/Git-1C1510?style=for-the-badge&logo=git&logoColor=CC785C)
 ![GitHub](https://img.shields.io/badge/GitHub-1C1510?style=for-the-badge&logo=github&logoColor=CC785C)
@@ -125,7 +103,7 @@ print(f"◈ Powered by: {me.ai_tools[0]}")
 ![Postman](https://img.shields.io/badge/Postman-1C1510?style=for-the-badge&logo=postman&logoColor=CC785C)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1C1510?style=for-the-badge&logo=postgresql&logoColor=CC785C)
 
-**`[ AI TOOLS 🤖 ]`**
+**AI Tools 🤖**
 
 ![Claude AI](https://img.shields.io/badge/Claude_AI-1C1510?style=for-the-badge&logo=anthropic&logoColor=CC785C)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-1C1510?style=for-the-badge&logo=github&logoColor=CC785C)
@@ -137,37 +115,29 @@ print(f"◈ Powered by: {me.ai_tools[0]}")
 
 <div align="center">
 
-```
-  ╭─── SKILL LEVEL ───────────────────────────────────────────
-  │                                                             
-  │  Python    ████████████████████  100%  🐍  Favorite!       
-  │  FastAPI   ███████████████████░   90%  ⚡  Primary API      
-  │  Flask     ████████████████░░░░   80%  🌶️  Alt. API        
-  │  REST API  ███████████████████░   90%  🔗  Architecture     
-  │  Git       ████████████████░░░░   80%  🐙  VCS             
-  │  Docker    █████████████░░░░░░░   65%  🐳  Container        
-  │  Linux     ████████████████░░░░   80%  🐧  System           
-  │                                                             
-  ╰─────────────────────────────────────────────────────────
-```
+**Skill Level**
+
+| Skill | Level | Note |
+|---|---|---|
+| Python | ⭐⭐⭐⭐⭐ (100%) | Favorite |
+| FastAPI | ⭐⭐⭐⭐☆ (90%) | Primary API |
+| Flask | ⭐⭐⭐⭐☆ (80%) | Alt. API |
+| REST API Design | ⭐⭐⭐⭐☆ (90%) | Architecture |
+| Git | ⭐⭐⭐⭐☆ (80%) | VCS |
+| Docker | ⭐⭐⭐☆☆ (65%) | Container |
+| Linux | ⭐⭐⭐⭐☆ (80%) | System |
 
 </div>
 
 ---
 
-## 🔌 ABOUT MY APIs
+## 🔌 About My APIs
 
 <div align="center">
 
-```
-╔══════════════════════════════════════════════════════════════════╗
-║  ⚡  MΛNZΛ_DEV  ·  API SPECIALIST  ·  PYTHON DEVELOPER  ⚡     
-║  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
-║  🔐 Secure     ⚡ Fast     📊 Documented     🌐 RESTful         
-║  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   
-║  ◈ Endpoint status: ALL SYSTEMS OPERATIONAL ✔                   
-╚══════════════════════════════════════════════════════════════════╝
-```
+**⚡ MΛNZΛ_DEV · API Specialist · Python Developer ⚡**
+
+🔐 Secure &nbsp;·&nbsp; ⚡ Fast &nbsp;·&nbsp; 📊 Documented &nbsp;·&nbsp; 🌐 RESTful
 
 </div>
 
@@ -190,13 +160,13 @@ print(f"◈ Powered by: {me.ai_tools[0]}")
 
 ---
 
-## 🛠️ MY PROJECTS
+## 🛠️ My Projects
 
 <div align="center">
 
-| 🚀 Project | 📋 Description | 🛠️ Stack | ⭐ | 🔗 |
-|:---:|:---|:---:|:---:|:---:|
-| **manzabioku** | 🌐 Personal Bio / Portfolio Hub | Web | 🔗 | [Live →](https://manzabioku.vercel.app) |
+| 🚀 Project | 📋 Description | 🛠️ Stack | 🔗 |
+|:---:|:---|:---:|:---:|
+| **manzabioku** | 🌐 Personal Bio / Portfolio Hub | Web | [Live →](https://manzabioku.vercel.app) |
 
 </div>
 
@@ -208,7 +178,7 @@ print(f"◈ Powered by: {me.ai_tools[0]}")
 
 ---
 
-## 📊 GITHUB STATS
+## 📊 GitHub Stats
 
 <div align="center">
 
@@ -230,7 +200,7 @@ print(f"◈ Powered by: {me.ai_tools[0]}")
 
 ---
 
-## 🐍 CONTRIBUTION SNAKE
+## 🐍 Contribution Snake
 
 <div align="center">
 
@@ -240,21 +210,19 @@ print(f"◈ Powered by: {me.ai_tools[0]}")
 
 ---
 
-## 🤖 AI TOOLBOX
+## 🤖 AI Toolbox
 
 <div align="center">
 
-```
-  ╭─── AI TOOLS I USE DAILY ────────────────────────────────
-  │                                                           
-  │  🤖  Claude AI   — Main AI for coding & logic            
-  │  ⚡  Copilot     — Autocomplete & suggestions            
-  │  💡  ChatGPT     — Research, brainstorm & ideas          
-  │                                                          
-  │  "AI is a tool, not a replacement for thinking" 💭       
-  │                                                           
-  ╰──────────────────────────────────────────────────────
-```
+**AI tools I use daily**
+
+🤖 **Claude AI** — Main AI for coding & logic
+&nbsp;·&nbsp;
+⚡ **Copilot** — Autocomplete & suggestions
+&nbsp;·&nbsp;
+💡 **ChatGPT** — Research, brainstorm & ideas
+
+> *"AI is a tool, not a replacement for thinking."* 💭
 
 ![Claude AI](https://img.shields.io/badge/Claude_AI-Anthropic-CC785C?style=for-the-badge&logo=anthropic&logoColor=F0EDE8&labelColor=1C1510)
 &nbsp;
@@ -266,7 +234,7 @@ print(f"◈ Powered by: {me.ai_tools[0]}")
 
 ---
 
-## 🌐 CONNECT WITH ME
+## 🌐 Connect With Me
 
 <div align="center">
 
@@ -280,15 +248,8 @@ print(f"◈ Powered by: {me.ai_tools[0]}")
 
 <div align="center">
 
-```bash
-MΛNZΛ_DEV@github:~$ echo "Thanks for visiting! ⭐ Star my repos!"
-◈ Thanks for visiting! ⭐ Star my repos!
-
-MΛNZΛ_DEV@github:~$ echo "Built with 💻 Code + 🤖 Claude AI + ☕ Coffee"
-◈ Built with 💻 Code + 🤖 Claude AI + ☕ Coffee
-
-MΛNZΛ_DEV@github:~$ █
-```
+**Thanks for visiting! ⭐ Star my repos!**
+Built with 💻 Code + 🤖 Claude AI + ☕ Coffee
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=13&duration=3000&pause=2000&color=CC785C&center=true&vCenter=true&width=600&height=25&lines=%E2%97%88+MANZA_DEV+%7C+Python+Dev+%7C+API+Specialist+%7C+Indonesia+%F0%9F%87%AE%F0%9F%87%A9" alt="Footer Typing"/>
 
